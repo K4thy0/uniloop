@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" role="img" aria-labelledby="title desc">
+  <title id="title">UNILOOP</title>
+  <desc id="desc">Símbolo infinito, nombre UNILOOP y eslogan Intercambia, ahorra, avanza</desc>
+  <g transform="translate(25 12)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M55 118C55 85 79 61 112 61c38 0 61 29 83 57 22-28 45-57 83-57 33 0 57 24 57 57 0 33-24 57-57 57-38 0-61-29-83-57-22 28-45 57-83 57-33 0-57-24-57-57Z" stroke="#3D427A" stroke-width="34"/>
+      <path d="M195 118c22-28 45-57 83-57 33 0 57 24 57 57 0 33-24 57-57 57-38 0-61-29-83-57Z" stroke="#9FD2E8" stroke-width="34"/>
+      <path d="M278 118c0 15-11 28-25 34" stroke="#61729F" stroke-width="34"/>
+      <path d="M57 118c0-33 24-57 57-57" stroke="#61729F" stroke-width="34" opacity=".45"/>
+    </g>
+    <path d="M314 8l12 29M343 44l22-17M350 76l23 4" fill="none" stroke="#3C89D0" stroke-width="12" stroke-linecap="round"/>
+    <path d="M270 151l25-10-3 18 13 12-27 7Z" fill="#9FD2E8"/>
+    <text x="183" y="137" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="40" font-weight="800" fill="#111827">UniLoop</text>
+  </g>
+  <text x="200" y="216" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#61729F"><tspan fill="#61729F">&quot;</tspan><tspan fill="#61729F">Intercambia,</tspan><tspan fill="#9FD2E8"> Ahorra,</tspan></text>
+  <text x="200" y="245" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#61729F">Avanza</text>
+</svg>
